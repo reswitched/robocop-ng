@@ -262,7 +262,7 @@ class Mod(Cog):
     async def bandel(
         self, ctx, day_count: int, target: discord.Member, *, reason: str = ""
     ):
-        """Bans a user for a given number of days, staff only."""
+        """Ban a user indefinitely and delete the last 0–7 days of their messages. Staff only."""
         await ctx.defer()
         # Hedge-proofing the code
         if target == ctx.author:
